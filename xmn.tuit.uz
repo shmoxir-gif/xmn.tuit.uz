@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Информация о дате</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: sans-serif; background: #f4f4f4; text-align: center; padding: 50px; }
+    .card { background: white; padding: 30px; border-radius: 10px; display: inline-block; box-shadow: 0 3px 12px rgba(0,0,0,0.1); }
+    .date { font-size: 24px; color: #0078D7; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Актуальная дата</h1>
+    <div class="date">04.11.2025</div>
+    <p>Информация обновляется вручную</p>
+  </div>
+</body>
+</html>
